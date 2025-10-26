@@ -1,0 +1,31 @@
+﻿@model BibliotecaMvc.Models.Livro
+
+@{
+    ViewData["Title"] = "Detalhes do Livro";
+}
+
+<div class="container mt-4 col-md-6">
+
+    <h1 class="mb-4 text-center">🔍 Detalhes do Livro</h1>
+
+    <div class="card p-4 shadow-sm">
+        <dl class="row mb-0">
+            <dt class="col-sm-4 fw-bold">Título:</dt>
+            <dd class="col-sm-8">@Model.Titulo</dd>
+
+            <dt class="col-sm-4 fw-bold">Páginas:</dt>
+            <dd class="col-sm-8">@Model.Paginas</dd>
+
+            <dt class="col-sm-4 fw-bold">Ano de Publicação:</dt>
+            <dd class="col-sm-8">@Model.AnoPublicacao</dd>
+
+            <dt class="col-sm-4 fw-bold">Autor:</dt>
+            <dd class="col-sm-8">@Model.Autor?.Nome</dd>
+        </dl>
+    </div>
+
+    <div class="d-flex justify-content-between mt-3">
+        <a asp-action="Edit" asp-route-id="@Model.LivroId" class="btn btn-warning">✏️ Editar</a>
+        <a asp-action="Index" class="btn btn-secondary">⬅️ Voltar</a>
+    </div>
+</div>

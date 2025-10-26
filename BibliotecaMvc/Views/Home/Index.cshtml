@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Biblioteca MVC";
+}
+
+<div class="container mt-4">
+
+    <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold">📚 Bem-vindo à Biblioteca MVC</h1>
+        <p class="lead text-muted">
+            Sistema simples para gerenciar autores e livros, com consultas em LINQ.
+        </p>
+    </div>
+
+    <div class="row text-center">
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <h4 class="card-title">👩‍💼 Autores</h4>
+                    <p class="card-text">Cadastre, edite e visualize os autores cadastrados na biblioteca.</p>
+                    <a asp-controller="Autores" asp-action="Index" class="btn btn-primary w-100">
+                        Gerenciar Autores
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <h4 class="card-title">📖 Livros</h4>
+                    <p class="card-text">Adicione e gerencie os livros e suas informações detalhadas.</p>
+                    <a asp-controller="Livros" asp-action="Index" class="btn btn-success w-100">
+                        Gerenciar Livros
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body">
+                    <h4 class="card-title">📊 Relatórios</h4>
+                    <p class="card-text">Veja consultas em LINQ com dados de autores e livros.</p>
+                    <a asp-controller="Relatorios" asp-action="Index" class="btn btn-warning w-100">
+                        Ver Relatórios
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center mt-5 text-muted">
+        <p>Desenvolvido para fins acadêmicos — @DateTime.Now.Year</p>
+    </footer>
+
+</div>
